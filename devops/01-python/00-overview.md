@@ -4,7 +4,13 @@ I come from an SRE background and I'm learning Python from the fundamentals up, 
 
 ## What Python is
 
-Python is a general-purpose programming language designed to be easy to read. In DevOps it fits the space between a shell script that has grown too big and a full application: automation, API calls, log parsing, and internal tools.
+> Python is an interpreted, interactive, object-oriented programming language. It incorporates modules, exceptions, dynamic typing, very high level dynamic data types, and classes.
+>
+> Source: [Python documentation, General FAQ](https://docs.python.org/3/faq/general.html#what-is-python)
+
+**In short:** I write readable instructions, and Python runs them for me, with no separate build step.
+
+In DevOps, Python fits the space between a shell script that has grown too big and a full application: automation, API calls, log parsing, and internal tools.
 
 - **Readable:** indentation defines code blocks, so the layout of the code shows its structure.
 - **Dynamically typed:** types belong to values, not variable names, and are checked while the program runs.
