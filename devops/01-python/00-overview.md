@@ -8,7 +8,7 @@ I come from an SRE background and I'm learning Python from the fundamentals up, 
 >
 > Source: [Python documentation, General FAQ](https://docs.python.org/3/faq/general.html#what-is-python)
 
-**In short:** I write readable instructions, and Python runs them for me, with no separate build step.
+**TL;DR:** I write readable instructions, and Python runs them for me, with no separate build step.
 
 In DevOps, Python fits the space between a shell script that has grown too big and a full application: automation, API calls, log parsing, and internal tools.
 

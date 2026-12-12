@@ -7,6 +7,8 @@ Every command and config block must have been run and verified.
 
 ## What it is
 
+**TL;DR:** One line in my own words: the mental model to remember.
+
 A plain-language explanation. Use one `###` heading per idea when the note covers several.
 
 ## Analogy
