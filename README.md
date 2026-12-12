@@ -14,6 +14,7 @@ These are personal notes for now. They may open up to contributions later.
 learnix/
 ├── _TEMPLATE.md        Format every note follows
 ├── glossary.md         Short definitions of common terms
+├── cheatsheets/        Quick syntax lookup, one file per topic
 └── devops/
     ├── 01-python/      One folder per topic, one file per concept
     └── 02-linux/
