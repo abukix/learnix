@@ -4,6 +4,9 @@ Quick syntax lookup for daily work. Explanations live in the [Python notes](../d
 
 ## Variables and types
 
+**What it is:** A variable is a name that points to a value. The type is the kind of value, such as text or a number.\
+**Common use:** storing hostnames, ports, limits, and settings so you can reuse them.
+
 ```python
 name = "web-01"      # str
 cpu = 85             # int
@@ -19,6 +22,9 @@ float("1.5")         # 1.5
 
 ## Operators
 
+**What it is:** Symbols that calculate, compare, or combine values.\
+**Common use:** checking limits, working out percentages, and combining conditions.
+
 ```python
 7 / 2                # 3.5   division
 7 // 2               # 3     floor division
@@ -33,6 +39,9 @@ owner is None        # the right way to check for None
 ```
 
 ## Strings
+
+**What it is:** Text inside quotes. String methods return a new string and never change the original.\
+**Common use:** cleaning up log lines, building messages, and searching text.
 
 ```python
 line = "  ERROR disk full  "
@@ -51,6 +60,9 @@ f"{load:.2f}"                   # "1.50"  two decimals
 
 ## Conditionals
 
+**What it is:** Code that runs only when a condition is true. Python checks from top to bottom and runs the first match.\
+**Common use:** alert levels, validating input, and skipping work that isn't needed.
+
 ```python
 if cpu > 90:
     status = "critical"
@@ -63,6 +75,9 @@ else:
 These count as false: `0`, `""`, `[]`, `{}`, `None`, `False`.
 
 ## Data structures
+
+**What it is:** Containers that hold several values under one name.\
+**Common use:** lists of servers, settings by name, and data returned by APIs.
 
 | Type | Use it for | Example |
 |---|---|---|
@@ -88,6 +103,9 @@ usage.get("web-99", 0)          # 0, default if missing
 ```
 
 ## Loops
+
+**What it is:** Code that repeats. `for` goes through items, and `while` repeats as long as a condition is true.\
+**Common use:** running the same check on every server, reading files line by line, and retrying.
 
 ```python
 for server in servers:
@@ -116,6 +134,9 @@ high = [host for host, percent in usage.items() if percent > 80]
 
 ## Functions
 
+**What it is:** A named block of code that takes inputs (arguments) and can return a result.\
+**Common use:** reusing logic, and splitting a long script into small parts that are easy to test.
+
 ```python
 def check(host, percent, limit=90):
     """Return a one-line status for a host."""
@@ -128,6 +149,9 @@ check("web-02", 95, limit=98)   # "web-02: ok"
 ```
 
 ## Errors
+
+**What it is:** Python raises an exception when something fails at runtime. `try` and `except` let you handle it instead of crashing.\
+**Common use:** bad input, missing files, and failed network calls.
 
 ```python
 try:
@@ -153,6 +177,9 @@ Read a traceback from the bottom: the error first, then the line that caused it.
 
 ## Files and JSON
 
+**What it is:** `open()` reads and writes files. JSON is a text format for structured data, and it maps closely to dictionaries and lists.\
+**Common use:** reading logs, loading config, and handling API responses.
+
 ```python
 import json
 from pathlib import Path
@@ -171,6 +198,9 @@ data = json.loads(text)                 # JSON text to dictionary
 
 ## Automation
 
+**What it is:** `os.environ` reads environment variables, and `subprocess` runs other programs from Python.\
+**Common use:** reading settings in containers and CI, and wrapping command-line tools.
+
 ```python
 import os
 import subprocess
@@ -187,6 +217,9 @@ result.stdout.strip()                   # "hello"
 
 ## Script starter
 
+**What it is:** A basic layout for a script. The last `if` runs `main()` only when you run the file directly, not when you import it.\
+**Common use:** starting any new script. The exit code tells cron, CI, or a shell whether it worked.
+
 ```python
 import sys
 
@@ -202,6 +235,9 @@ if __name__ == "__main__":
 
 ## Terminal
 
+**What it is:** Commands for running Python and managing packages. A virtual environment keeps each project's packages separate.\
+**Common use:** setting up a project and installing what it needs.
+
 ```bash
 python3 script.py                  # run a script
 python3 -m venv .venv              # create a virtual environment
@@ -212,6 +248,9 @@ deactivate                         # leave it
 ```
 
 ## Common traps
+
+**What it is:** Mistakes that look correct but behave in unexpected ways.\
+**Common use:** check here when the code runs but the result is wrong.
 
 - `b = a` on a list does not copy it. Both names point to the same list. Use `a.copy()`.
 - `def add(x, items=[])` shares one list between calls. Use `items=None` and create the list inside.
